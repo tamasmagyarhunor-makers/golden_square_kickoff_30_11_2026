@@ -1,0 +1,1 @@
+# Golden Square kickoff readme
