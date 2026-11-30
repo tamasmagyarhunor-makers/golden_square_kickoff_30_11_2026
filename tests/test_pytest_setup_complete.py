@@ -1,2 +1,2 @@
-def test_pytest_setyp_complete():
+def test_pytest_setup_complete():
     assert True
